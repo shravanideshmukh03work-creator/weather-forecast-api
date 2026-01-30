@@ -1,0 +1,62 @@
+/* Page Setup */
+.weatherPage .sapMPageScroll {
+    background: linear-gradient(to bottom, #f0f4f8 0%, #d7e3ec 100%) !important;
+    height: 100% !important;
+}
+
+.fullHeightContainer {
+    min-height: 98vh; /* Covers the full screen height */
+    width: 100%;
+    padding-bottom: 2rem;
+}
+
+.maxWidth900 { max-width: 900px !important; width: 100% !important; }
+.maxWidth500 { max-width: 500px !important; width: 100% !important; }
+
+/* Typography & Alignment */
+.cityTitle { font-size: 3.5rem !important; color: #1a2a3a !important; font-weight: bold !important; margin: 0 !important; }
+.mainEmoji { font-size: 9rem !important; line-height: 1 !important; margin: 5px 0 !important; display: block; }
+.mainTemp { font-size: 6rem !important; color: #1a2a3a !important; font-weight: 300 !important; }
+.conditionText { font-size: 1.5rem; color: #5a6a7a; text-transform: uppercase; letter-spacing: 4px; }
+
+/* Glass Cards */
+.glassCard {
+    background: rgba(255, 255, 255, 0.45) !important;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    padding: 20px;
+}
+
+/* Vertical Metric Stacking */
+.glassCardVertical {
+    background: rgba(255, 255, 255, 0.6) !important;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    padding: 18px 30px;
+    margin-bottom: 15px;
+    width: 100% !important;
+    display: flex;
+    flex-direction: row !important;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.metricLabel { font-size: 1rem !important; font-weight: bold !important; color: #2c3e50 !important; text-transform: uppercase; }
+.metricValue { font-size: 1.8rem !important; color: #1a2a3a !important; margin: 0 !important; }
+
+/* Forecast Details */
+.forecastDay { color: #5a6a7a; font-weight: bold; }
+.forecastEmoji { font-size: 2.8rem; margin: 5px 0; }
+.forecastTemp { font-weight: bold; font-size: 1.2rem; }
+
+/* Mobile View Optimization */
+@media (max-width: 600px) {
+    .fullHeightContainer { min-height: 95vh; padding: 10px; }
+    .cityTitle { font-size: 2.8rem !important; }
+    .mainEmoji { font-size: 6.5rem !important; }
+    .mainTemp { font-size: 4rem !important; }
+    .conditionText { font-size: 1.1rem; letter-spacing: 2px; }
+    .glassCardVertical { padding: 15px 20px; margin-bottom: 10px; }
+    .metricValue { font-size: 1.4rem !important; }
+    .metricLabel { font-size: 0.85rem !important; }
+}
